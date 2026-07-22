@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gregorio Alexander — Hilando / Entre Líneas</title>
+  <meta name="description" content="Portafolio editorial y universo narrativo de Gregorio Alexander. Estrategia, contenido, narrativa y dirección para marcas y proyectos que buscan decir mejor quiénes son.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Gregorio Alexander — Hilando / Entre Líneas">
+  <meta property="og:description" content="Portafolio editorial y universo narrativo. Estrategia, contenido, narrativa y dirección.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+
+  <!-- Preload fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/layout.css">
+  <link rel="stylesheet" href="styles/homepage.css">
+</head>
+<body>
+  <div class="page">
+
+    <!-- ========== NAV ========== -->
+    <nav class="site-nav" role="navigation" aria-label="Navegación principal">
+      <div class="site-nav__inner">
+        <a href="index.html" class="site-nav__brand" aria-label="Inicio">
+          Gregorio Alexander
+        </a>
+
+        <button class="site-nav__toggle" aria-label="Abrir menú" aria-expanded="false" id="nav-toggle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" class="nav-line nav-line--top"/>
+            <line x1="3" y1="12" x2="21" y2="12" class="nav-line nav-line--mid"/>
+            <line x1="3" y1="18" x2="21" y2="18" class="nav-line nav-line--bot"/>
+          </svg>
+        </button>
+
+        <div class="site-nav__overlay" id="nav-overlay"></div>
+
+        <ul class="site-nav__links" id="nav-links">
+          <li><a href="index.html" class="site-nav__link is-active">Inicio</a></li>
+          <li><a href="hilando.html" class="site-nav__link">Hilando</a></li>
+          <li><a href="entre-lineas.html" class="site-nav__link">Entre Líneas</a></li>
+          <li><a href="sobre-mi.html" class="site-nav__link">Sobre mí</a></li>
+          <li><a href="contacto.html" class="site-nav__link">Contacto</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+
+      <!-- ========== 1. HERO ========== -->
+      <section class="hero" id="hero">
+        <!-- Ink splash decorations -->
+        <div class="ink-splash-deco ink-splash-deco--1" aria-hidden="true"></div>
+        <div class="ink-splash-deco ink-splash-deco--2" aria-hidden="true"></div>
+
+        <div class="hero__inner">
+          <!-- Main column: manifesto -->
+          <div class="hero__content">
+            <p class="label label--slash reveal">Manifiesto</p>
+            <h1 class="hero__manifesto reveal">
+              Me interesa construir relatos que no solo informen, sino que <span class="accent-circle">revelen</span> algo más.
+            </h1>
+            <div class="hero__body reveal reveal-delay-1">
+              <p>Algo que una marca todavía no sabe decir. Algo que un equipo todavía no logra ordenar. Una conversación que todavía busca forma.</p>
+              <p>Trabajo en la intersección entre estrategia, contenido, cultura y narrativa. Acompaño ideas, marcas y proyectos a tomar forma con claridad, sensibilidad y dirección.</p>
+            </div>
+            <div class="hero__cta reveal reveal-delay-2">
+              <a href="#entre-lineas" class="btn btn--primary">
+                Saber más <span class="btn__arrow" aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Sidebar: dark panel with palabras guía -->
+          <aside class="hero__aside reveal reveal-delay-3" aria-label="Palabras guía">
+            <p class="label label--slash" style="margin-bottom: var(--space-sm);">Palabras guía</p>
+            <div class="hero__palabras">
+              <span>cuidado</span>
+              <span>hilo</span>
+              <span>lectura</span>
+              <span>pausa</span>
+              <span>presencia</span>
+              <span>materia</span>
+              <span>subrayado</span>
+              <span>voz</span>
+              <span class="is-accent">criterio</span>
+              <span>resonancia</span>
+            </div>
+            <p class="hero__hand-note">editar es entender<br>lo esencial.</p>
+          </aside>
+        </div>
+
+        <!-- Handwritten margin note -->
+        <p class="hand-text hand-text--margin-note hero__margin-note" aria-hidden="true">editar es entender lo esencial.</p>
+
+        <!-- Torn paper edge -->
+        <div class="torn-edge" aria-hidden="true">
+          <svg viewBox="0 0 1440 50" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 25 C20 10, 50 35, 80 18 S130 30, 160 12 S210 38, 240 20 S290 8, 320 28 S370 35, 400 14 S450 25, 480 10 S530 38, 560 22 S610 8, 640 30 S690 35, 720 16 S770 28, 800 12 S850 38, 880 20 S930 8, 960 32 S1010 25, 1040 14 S1090 38, 1120 18 S1170 28, 1200 10 S1250 35, 1280 22 S1330 38, 1360 14 S1410 25, 1440 20 L1440 50 L0 50 Z" fill="var(--color-paper)" opacity="0.5"/>
+            <path d="M0 30 C25 15, 55 38, 85 22 S140 10, 170 32 S220 40, 250 18 S300 8, 330 30 S380 38, 410 16 S460 28, 490 12 S540 36, 570 24 S620 10, 650 32 S700 38, 730 18 S780 26, 810 10 S860 36, 890 22 S940 8, 970 30 S1020 28, 1050 16 S1100 36, 1130 20 S1180 30, 1210 12 S1260 38, 1290 24 S1340 36, 1370 16 S1420 28, 1440 22 L1440 50 L0 50 Z" fill="var(--color-bg)" opacity="0.9"/>
+          </svg>
+        </div>
+      </section>
+
+      <!-- ========== PALABRAS BANNER ========== -->
+      <div class="palabras-banner" aria-hidden="true">
+        <div class="palabras-banner__track">
+          <span class="palabras-banner__word">cuidado</span>
+          <span class="palabras-banner__dot">·</span>
+          <span class="palabras-banner__word">hilo</span>
+          <span class="palabras-banner__dot">·</span>
+          <span class="palabras-banner__word">lectura</span>
+          <span class="palabras-banner__dot">·</span>
+          <span class="palabras-banner__word">pausa</span>
+          <span class="palabras-banner__dot">·</span>
+          <span class="palabras-banner__word">presencia</span>
+          <span class="palabras-banner__dot">·</span>
+          <span class="palabras-banner__word">materia</span>
+          <span class="palabras-banner__dot">·</span>
+          <span class="palabras-banner__word">subrayado</span>
+          <span class="palabras-banner__dot">·</span>
+          <span class="palabras-banner__word">voz</span>
+          <span class="palabras-banner__dot">·</span>
+          <span class="palabras-banner__word">criterio</span>
+          <span class="palabras-banner__dot">·</span>
+          <span class="palabras-banner__word">resonancia</span>
+          <span class="palabras-banner__dot">·</span>
+          <!-- Duplicated for seamless loop -->
+          <span class="palabras-banner__word">cuidado</span>
+          <span class="palabras-banner__dot">·</span>
+          <span class="palabras-banner__word">hilo</span>
+          <span class="palabras-banner__dot">·</span>
+          <span class="palabras-banner__word">lectura</span>
+          <span class="palabras-banner__dot">·</span>
+          <span class="palabras-banner__word">pausa</span>
+          <span class="palabras-banner__dot">·</span>
+          <span class="palabras-banner__word">presencia</span>
+          <span class="palabras-banner__dot">·</span>
+          <span class="palabras-banner__word">materia</span>
+          <span class="palabras-banner__dot">·</span>
+          <span class="palabras-banner__word">subrayado</span>
+          <span class="palabras-banner__dot">·</span>
+          <span class="palabras-banner__word">voz</span>
+          <span class="palabras-banner__dot">·</span>
+          <span class="palabras-banner__word">criterio</span>
+          <span class="palabras-banner__dot">·</span>
+          <span class="palabras-banner__word">resonancia</span>
+          <span class="palabras-banner__dot">·</span>
+        </div>
+      </div>
+
+      <!-- ========== 2. ENTRE LÍNEAS ========== -->
+      <section class="section section-entrelineas" id="entre-lineas">
+        <!-- Ink blot decoration -->
+        <div class="ink-splash-deco ink-splash-deco--entrelineas" aria-hidden="true"></div>
+
+        <div class="section__inner--reading">
+          <p class="label label--slash reveal">El universo</p>
+          <h2 class="section-entrelineas__title reveal">Entre Líneas:<br>el universo.</h2>
+          <div class="section-entrelineas__body reveal">
+            <p>Donde la comunicación, las historias y el sentido se cruzan.</p>
+            <p>No es solo un portafolio o proyecto editorial. Es el lugar donde la observación, la conversación y el contenido forman parte de una misma práctica.</p>
+            <p>Aquí vive parte de lo que creo: el podcast, contenido o proyectos que expanden la mirada más allá de una necesidad.</p>
+          </div>
+          <div class="reveal">
+            <a href="entre-lineas.html" class="btn btn--ghost">
+              Explorar el contenido <span class="btn__arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== INK DOT SEPARATOR ========== -->
+      <div class="ink-dot" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+
+      <!-- ========== 3. HILANDO ========== -->
+      <section class="section section-hilando" id="hilando">
+        <div class="section__inner--reading">
+          <p class="label label--slash reveal">La práctica</p>
+          <h2 class="section-hilando__title reveal">Hilando:<br>la práctica.</h2>
+          <div class="section-hilando__body reveal">
+            <p>Mi oficio de narrar y dirigir.</p>
+            <p>Acompaño procesos que necesitan ordenar ideas, construir un hilo conductor y encontrar una forma más clara y propia de decir quiénes son.</p>
+            <p>Acompaño procesos. <em>No solo ejecuciones.</em></p>
+          </div>
+          <p class="hand-text hand-text--rotate reveal" style="margin-top: var(--space-md); margin-bottom: var(--space-lg);">Acompaño procesos. No solo ejecuciones.</p>
+          <div class="reveal">
+            <a href="hilando.html" class="btn btn--ghost">
+              Ver proyectos <span class="btn__arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== 4. SERVICIOS ========== -->
+      <section class="section" id="servicios">
+        <div class="section__inner">
+          <p class="label label--slash reveal">Lo que hago</p>
+          <h2 class="section-hilando__title reveal">Servicios</h2>
+
+          <div class="services-grid">
+            <div class="service-item collage-card collage-card--tilt-left reveal">
+              <span class="service-item__number" aria-hidden="true">01</span>
+              <h3 class="service-item__name">Estrategia de comunicación</h3>
+              <p class="service-item__desc">Dar forma a ideas complejas para convertirlas en relatos claros y con dirección.</p>
+            </div>
+
+            <div class="service-item collage-card collage-card--tilt-right service-item--amber reveal reveal-delay-1">
+              <span class="service-item__number" aria-hidden="true">02</span>
+              <h3 class="service-item__name">Contenido estratégico</h3>
+              <p class="service-item__desc">Definir qué decir, cómo sostenerlo y cómo construir consistencia en el tiempo.</p>
+            </div>
+
+            <div class="service-item collage-card collage-card--tilt-right service-item--amber reveal reveal-delay-2">
+              <span class="service-item__number" aria-hidden="true">03</span>
+              <h3 class="service-item__name">Branding verbal</h3>
+              <p class="service-item__desc">Encontrar el lenguaje, el tono y la historia que construyen identidad.</p>
+            </div>
+
+            <div class="service-item collage-card collage-card--tilt-left reveal reveal-delay-3">
+              <span class="service-item__number" aria-hidden="true">04</span>
+              <h3 class="service-item__name">Storytelling y proyectos editoriales</h3>
+              <p class="service-item__desc">Desarrollar formatos que permiten contar desde un lugar más humano y memorable.</p>
+            </div>
+          </div>
+
+          <p class="hand-text reveal" style="margin-top: var(--space-xl); text-align: center;">— ideas sueltas → encontrar el hilo → cortar desde lo humano → menos, pero mejor —</p>
+        </div>
+      </section>
+
+      <!-- ========== 5. PROYECTOS SELECCIONADOS ========== -->
+      <section class="section section--dark" id="proyectos">
+        <!-- Ink splash in projects -->
+        <div class="ink-splash-deco ink-splash-deco--proyectos" aria-hidden="true"></div>
+
+        <!-- Torn edge top -->
+        <div class="torn-edge torn-edge--top" aria-hidden="true">
+          <svg viewBox="0 0 1440 50" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 25 C20 10, 50 35, 80 18 S130 30, 160 12 S210 38, 240 20 S290 8, 320 28 S370 35, 400 14 S450 25, 480 10 S530 38, 560 22 S610 8, 640 30 S690 35, 720 16 S770 28, 800 12 S850 38, 880 20 S930 8, 960 32 S1010 25, 1040 14 S1090 38, 1120 18 S1170 28, 1200 10 S1250 35, 1280 22 S1330 38, 1360 14 S1410 25, 1440 20 L1440 50 L0 50 Z" fill="var(--color-dark-bg)"/>
+          </svg>
+        </div>
+
+        <div class="section__inner--wide" style="position: relative; z-index: 1;">
+          <p class="label label--slash reveal">Proyectos seleccionados</p>
+
+          <div class="projects-list">
+            <article class="project-entry reveal">
+              <div>
+                <p class="project-entry__label">PepsiCo LATAM</p>
+                <h3 class="project-entry__title">
+                  <a href="hilando.html#caso-1">Cultura Digital LATAM</a>
+                </h3>
+                <p class="project-entry__desc">Narrativa y enfoque de comunicación para una agenda regional de cultura y transformación.</p>
+              </div>
+              <span class="project-entry__arrow" aria-hidden="true">→</span>
+            </article>
+
+            <article class="project-entry reveal">
+              <div>
+                <p class="project-entry__label">PepsiCo LATAM</p>
+                <h3 class="project-entry__title">
+                  <a href="hilando.html#caso-2">Más Allá de los Códigos: Mujeres en Tech</a>
+                </h3>
+                <p class="project-entry__desc">Construir confianza a través de historias reales de mujeres en roles tecnológicos.</p>
+              </div>
+              <span class="project-entry__arrow" aria-hidden="true">→</span>
+            </article>
+
+            <article class="project-entry reveal">
+              <div>
+                <p class="project-entry__label">Proyecto independiente</p>
+                <h3 class="project-entry__title">
+                  <a href="hilando.html#caso-3">Taguarita Digital</a>
+                </h3>
+                <p class="project-entry__desc">Agencia creativa cofundada junto a Perla Alcalá, enfocada en presencia digital a través de contenido, branding y experiencias.</p>
+              </div>
+              <span class="project-entry__arrow" aria-hidden="true">→</span>
+            </article>
+          </div>
+        </div>
+
+        <!-- Torn edge bottom -->
+        <div class="torn-edge" aria-hidden="true">
+          <svg viewBox="0 0 1440 50" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 25 C20 10, 50 35, 80 18 S130 30, 160 12 S210 38, 240 20 S290 8, 320 28 S370 35, 400 14 S450 25, 480 10 S530 38, 560 22 S610 8, 640 30 S690 35, 720 16 S770 28, 800 12 S850 38, 880 20 S930 8, 960 32 S1010 25, 1040 14 S1090 38, 1120 18 S1170 28, 1200 10 S1250 35, 1280 22 S1330 38, 1360 14 S1410 25, 1440 20 L1440 50 L0 50 Z" fill="var(--color-bg)"/>
+          </svg>
+        </div>
+      </section>
+
+      <!-- ========== 6. MIRADA ========== -->
+      <section class="section section-mirada" id="mirada">
+        <!-- Ink splash -->
+        <div class="ink-splash-deco ink-splash-deco--mirada" aria-hidden="true"></div>
+
+        <div class="section-mirada__inner reveal">
+          <div class="pull-quote pull-quote--lg">
+            <p class="pull-quote__text">
+              A veces lo que hace falta no es producir más, sino detenerse, entender mejor y elegir qué <span class="accent-underline">vale la pena</span> decir.
+            </p>
+          </div>
+          <p class="hand-text hand-text--lg hand-text--rotate reveal" style="margin-top: var(--space-xl);">
+            Observar es el primer acto de narrar.
+          </p>
+        </div>
+      </section>
+
+      <!-- ========== 7. CIERRE / CONTACTO ========== -->
+      <section class="section section-cierre" id="cierre">
+        <div class="reveal">
+          <p class="section-cierre__text">Si estás trabajando en una idea, una marca o un proyecto y sientes que todavía no termina de cerrar, podemos conversarlo.</p>
+          <a href="contacto.html" class="btn btn--primary">
+            Escríbeme <span class="btn__arrow" aria-hidden="true">→</span>
+          </a>
+          <p class="hand-text hand-text--lg hand-text--rotate-right section-cierre__hand-note" style="margin-top: var(--space-xl);">
+            Editamos para que otros entiendan mejor.
+          </p>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer">
+      <div class="site-footer__texture" aria-hidden="true"></div>
+      <div class="site-footer__inner">
+        <div class="site-footer__col-left">
+          <p class="site-footer__brand">Gregorio Alexander</p>
+          <p class="site-footer__sub">Hilando / Entre Líneas</p>
+          <p class="site-footer__hand-note">siempre entre líneas.</p>
+        </div>
+        <div class="site-footer__col-center">
+          <nav class="site-footer__nav" aria-label="Navegación del pie de página">
+            <a href="index.html" class="site-footer__link">Inicio</a>
+            <a href="hilando.html" class="site-footer__link">Hilando</a>
+            <a href="entre-lineas.html" class="site-footer__link">Entre Líneas</a>
+            <a href="sobre-mi.html" class="site-footer__link">Sobre mí</a>
+            <a href="contacto.html" class="site-footer__link">Contacto</a>
+          </nav>
+        </div>
+        <div class="site-footer__col-right">
+          <p class="site-footer__palabras">cuidado · hilo · lectura<br>pausa · presencia · materia<br>subrayado · voz · criterio</p>
+          <p class="site-footer__copy">© 2025 Gregorio Alexander. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- ========== JS: Nav mobile + scroll reveal ========== -->
+  <script>
+    /* --- Mobile nav --- */
+    const toggle = document.getElementById('nav-toggle');
+    const links  = document.getElementById('nav-links');
+    const overlay = document.getElementById('nav-overlay');
+
+    if (toggle) {
+      toggle.addEventListener('click', () => {
+        const open = links.classList.toggle('is-open');
+        overlay.classList.toggle('is-open', open);
+        toggle.setAttribute('aria-expanded', open);
+        document.body.style.overflow = open ? 'hidden' : '';
+      });
+
+      overlay.addEventListener('click', () => {
+        links.classList.remove('is-open');
+        overlay.classList.remove('is-open');
+        toggle.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+      });
+    }
+
+    /* --- Scroll reveal (respeta prefers-reduced-motion) --- */
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (!prefersReducedMotion) {
+      const reveals = document.querySelectorAll('.reveal');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.12,
+        rootMargin: '0px 0px -40px 0px'
+      });
+
+      reveals.forEach(el => observer.observe(el));
+    } else {
+      document.querySelectorAll('.reveal').forEach(el => el.classList.add('is-visible'));
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entre Líneas — Gregorio Alexander</title>
+  <meta name="description" content="Entre Líneas: podcast, series y notas. El espacio donde la observación, la conversación y el contenido forman parte de una misma práctica.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Entre Líneas — Gregorio Alexander">
+  <meta property="og:description" content="Podcast, series y notas. El espacio donde la observación, la conversación y el contenido forman parte de una misma práctica.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+
+  <!-- Preload fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/layout.css">
+  <link rel="stylesheet" href="styles/entre-lineas.css">
+</head>
+<body>
+  <div class="page">
+
+    <!-- ========== NAV ========== -->
+    <nav class="site-nav" role="navigation" aria-label="Navegación principal">
+      <div class="site-nav__inner">
+        <a href="index.html" class="site-nav__brand" aria-label="Inicio">
+          Gregorio Alexander
+        </a>
+
+        <button class="site-nav__toggle" aria-label="Abrir menú" aria-expanded="false" id="nav-toggle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" class="nav-line nav-line--top"/>
+            <line x1="3" y1="12" x2="21" y2="12" class="nav-line nav-line--mid"/>
+            <line x1="3" y1="18" x2="21" y2="18" class="nav-line nav-line--bot"/>
+          </svg>
+        </button>
+
+        <div class="site-nav__overlay" id="nav-overlay"></div>
+
+        <ul class="site-nav__links" id="nav-links">
+          <li><a href="index.html" class="site-nav__link">Inicio</a></li>
+          <li><a href="hilando.html" class="site-nav__link">Hilando</a></li>
+          <li><a href="entre-lineas.html" class="site-nav__link is-active">Entre Líneas</a></li>
+          <li><a href="sobre-mi.html" class="site-nav__link">Sobre mí</a></li>
+          <li><a href="contacto.html" class="site-nav__link">Contacto</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+
+      <!-- ========== 1. INTRO ========== -->
+      <section class="el-intro" id="intro">
+        <div class="el-intro__inner">
+          <p class="label label--slash reveal">El universo</p>
+          <h1 class="el-intro__title reveal">Entre Líneas</h1>
+          <p class="el-intro__body reveal">
+            El espacio donde la observación, la conversación y el contenido forman parte de una misma práctica.
+          </p>
+          <p class="hand-text hand-text--rotate reveal reveal-delay-1" aria-hidden="true">donde la comunicación, las historias y el sentido se cruzan.</p>
+        </div>
+      </section>
+
+      <!-- ========== 2. PODCAST ========== -->
+      <section class="el-section el-podcast" id="podcast">
+        <div class="el-section__inner">
+          <p class="label label--slash reveal">Podcast</p>
+          <h2 class="el-section__title reveal">Episodios</h2>
+
+          <!-- Featured episode -->
+          <article class="el-podcast-card collage-card collage-card--tilt-left reveal">
+            <div class="el-podcast-card__cover" aria-hidden="true">
+              <span class="el-podcast-card__cover-placeholder">Portada del podcast</span>
+            </div>
+            <div class="el-podcast-card__body">
+              <p class="el-podcast-card__ep">Episodio más reciente</p>
+              <h3 class="el-podcast-card__title">
+                <span class="el-pending">[PENDIENTE: contenido real]</span>
+                Título del episodio
+              </h3>
+              <p class="el-podcast-card__hook">Una línea de contexto sobre de qué trata este episodio, qué pregunta abre o qué observación lo sostiene.</p>
+              <p class="el-podcast-card__excerpt">
+                <span class="el-pending">[PENDIENTE: contenido real]</span>
+                Dos o tres líneas que dan contexto del episodio. De qué trata, qué conversación propone, qué pregunta queda abierta al final. Lo suficiente para invitar a escuchar.
+              </p>
+              <div class="el-podcast-card__cta">
+                <a href="#" class="btn btn--primary">
+                  Escuchar episodio <span class="btn__arrow" aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- More episodes -->
+          <div class="el-podcast-list">
+            <article class="el-podcast-item reveal">
+              <p class="el-podcast-item__ep">Episodio 02</p>
+              <h3 class="el-podcast-item__title">
+                <span class="el-pending">[PENDIENTE: contenido real]</span>
+                Título del episodio
+              </h3>
+              <p class="el-podcast-item__context">Una línea de contexto sobre este episodio.</p>
+              <a href="#" class="el-podcast-item__link">Escuchar episodio →</a>
+            </article>
+
+            <article class="el-podcast-item reveal">
+              <p class="el-podcast-item__ep">Episodio 01</p>
+              <h3 class="el-podcast-item__title">
+                <span class="el-pending">[PENDIENTE: contenido real]</span>
+                Título del episodio
+              </h3>
+              <p class="el-podcast-item__context">Una línea de contexto sobre este episodio.</p>
+              <a href="#" class="el-podcast-item__link">Escuchar episodio →</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== 3. SERIES ========== -->
+      <section class="el-section" id="series">
+        <div class="el-section__inner">
+          <p class="label label--slash reveal">Series</p>
+          <h2 class="el-section__title reveal">Territorios</h2>
+
+          <div class="el-series-grid">
+            <article class="el-series-card el-series-card--amber collage-card--tilt-left reveal">
+              <h3 class="el-series-card__name">Sanando Entre Líneas</h3>
+              <p class="el-series-card__territory">
+                <span class="el-pending">[PENDIENTE: contenido real]</span>
+                Un territorio donde la sanación, el proceso interior y la vulnerabilidad se encuentran con la palabra.
+              </p>
+              <span class="el-series-card__status">Próximamente</span>
+            </article>
+
+            <article class="el-series-card el-series-card--dark collage-card--tilt-right reveal">
+              <h3 class="el-series-card__name">Amando Entre Líneas</h3>
+              <p class="el-series-card__territory">
+                <span class="el-pending">[PENDIENTE: contenido real]</span>
+                Un espacio para explorar el amor, las relaciones y la intimidad desde la observación y la escritura.
+              </p>
+              <span class="el-series-card__status">Próximamente</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== 4. NOTAS / TEXTOS ========== -->
+      <section class="el-section el-notas-section" id="notas">
+        <div class="el-section__inner">
+          <p class="label label--slash reveal">Notas y textos</p>
+          <h2 class="el-section__title reveal">Lecturas</h2>
+
+          <div class="el-notas-list">
+            <article class="el-nota reveal">
+              <h3 class="el-nota__title">
+                <span class="el-pending">[PENDIENTE: contenido real]</span>
+                Título de la nota
+              </h3>
+              <p class="el-nota__excerpt">
+                Extracto breve del texto. Unas líneas que inviten a entrar en la lectura completa, que sugieran sin revelar del todo. Lo suficiente para generar curiosidad.
+              </p>
+              <a href="#" class="el-nota__link">Leer más →</a>
+            </article>
+
+            <article class="el-nota reveal">
+              <h3 class="el-nota__title">
+                <span class="el-pending">[PENDIENTE: contenido real]</span>
+                Título de la nota
+              </h3>
+              <p class="el-nota__excerpt">
+                Extracto breve del texto. Unas líneas que inviten a entrar en la lectura completa, que sugieran sin revelar del todo. Lo suficiente para generar curiosidad.
+              </p>
+              <a href="#" class="el-nota__link">Leer más →</a>
+            </article>
+
+            <article class="el-nota reveal">
+              <h3 class="el-nota__title">
+                <span class="el-pending">[PENDIENTE: contenido real]</span>
+                Título de la nota
+              </h3>
+              <p class="el-nota__excerpt">
+                Extracto breve del texto. Unas líneas que inviten a entrar en la lectura completa, que sugieran sin revelar del todo. Lo suficiente para generar curiosidad.
+              </p>
+              <a href="#" class="el-nota__link">Leer más →</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== 5. CIERRE ========== -->
+      <section class="el-cierre" id="cierre">
+        <div class="el-cierre__inner reveal">
+          <p class="el-cierre__text">Si algo de lo que leíste aquí resonó, el contenido seguirá expandiéndose.</p>
+          <a href="contacto.html" class="btn btn--primary">
+            Escríbeme <span class="btn__arrow" aria-hidden="true">→</span>
+          </a>
+          <p class="hand-text el-cierre__hand reveal reveal-delay-1" aria-hidden="true">Observar es el primer acto de narrar.</p>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__col-left">
+          <p class="site-footer__brand">Gregorio Alexander</p>
+          <p class="site-footer__sub">Hilando / Entre Líneas</p>
+          <p class="site-footer__hand-note">editar es entender lo esencial.</p>
+        </div>
+        <div class="site-footer__col-center">
+          <nav class="site-footer__nav" aria-label="Navegación del pie de página">
+            <a href="index.html" class="site-footer__link">Inicio</a>
+            <a href="hilando.html" class="site-footer__link">Hilando</a>
+            <a href="entre-lineas.html" class="site-footer__link">Entre Líneas</a>
+            <a href="sobre-mi.html" class="site-footer__link">Sobre mí</a>
+            <a href="contacto.html" class="site-footer__link">Contacto</a>
+          </nav>
+        </div>
+        <div class="site-footer__col-right">
+          <p class="site-footer__palabras">cuidado · hilo · lectura<br>pausa · presencia · materia<br>subrayado · voz · criterio</p>
+          <p class="site-footer__copy">© 2025 Gregorio Alexander</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- ========== JS: Nav mobile + scroll reveal ========== -->
+  <script>
+    /* --- Mobile nav --- */
+    const toggle = document.getElementById('nav-toggle');
+    const links  = document.getElementById('nav-links');
+    const overlay = document.getElementById('nav-overlay');
+
+    if (toggle) {
+      toggle.addEventListener('click', () => {
+        const open = links.classList.toggle('is-open');
+        overlay.classList.toggle('is-open', open);
+        toggle.setAttribute('aria-expanded', open);
+        document.body.style.overflow = open ? 'hidden' : '';
+      });
+
+      overlay.addEventListener('click', () => {
+        links.classList.remove('is-open');
+        overlay.classList.remove('is-open');
+        toggle.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+      });
+    }
+
+    /* --- Scroll reveal (respeta prefers-reduced-motion) --- */
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (!prefersReducedMotion) {
+      const reveals = document.querySelectorAll('.reveal');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.12,
+        rootMargin: '0px 0px -40px 0px'
+      });
+
+      reveals.forEach(el => observer.observe(el));
+    } else {
+      document.querySelectorAll('.reveal').forEach(el => el.classList.add('is-visible'));
+    }
+  </script>
+</body>
+</html>

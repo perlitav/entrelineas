@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 260" fill="none">
+  <!-- Vertical drip ink blot -->
+  <path d="M90 20c-20 5-38 18-48 38-12 24-8 52 8 72 12 16 30 26 50 26 18 0 36-8 46-24 14-18 16-42 6-64-10-22-30-40-52-48-4-1-7-1-10 0z" fill="currentColor" opacity="0.15"/>
+  <path d="M85 80c-10 5-18 16-16 28 2 10 10 18 20 20 8 1 18-2 22-10 6-10 2-24-8-30-4-3-10-6-16-8h-2z" fill="currentColor" opacity="0.20"/>
+  <!-- Drip trail -->
+  <path d="M92 165c-2 8-1 18 3 25 3 6 8 10 10 18 2 8-1 16-4 22" stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity="0.12" fill="none"/>
+  <circle cx="98" cy="220" r="5" fill="currentColor" opacity="0.14"/>
+  <circle cx="95" cy="240" r="3" fill="currentColor" opacity="0.10"/>
+</svg>

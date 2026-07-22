@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 50" fill="none">
+  <!-- Hand-drawn circle/oval for highlighting words -->
+  <ellipse cx="60" cy="25" rx="55" ry="20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 0" opacity="0.7" fill="none"
+    transform="rotate(-2 60 25)"
+    style="stroke-dashoffset: 0;">
+  </ellipse>
+  <!-- Second slightly offset pass for hand-drawn feel -->
+  <ellipse cx="61" cy="24" rx="53" ry="19" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity="0.3" fill="none"
+    transform="rotate(1 61 24)">
+  </ellipse>
+</svg>

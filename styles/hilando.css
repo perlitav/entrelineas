@@ -1,0 +1,465 @@
+/* =============================================
+   HILANDO — Página de servicios y casos
+   ============================================= */
+
+/* ---------- Page intro ---------- */
+.hilando-intro {
+  padding: var(--space-3xl) var(--space-lg) var(--space-2xl);
+}
+
+.hilando-intro__inner {
+  max-width: var(--max-width-reading);
+  margin: 0 auto;
+}
+
+.hilando-intro__label {
+  margin-bottom: var(--space-lg);
+}
+
+.hilando-intro__title {
+  font-size: var(--text-h1);
+  font-weight: 400;
+  margin-bottom: var(--space-lg);
+}
+
+.hilando-intro__body {
+  font-size: var(--text-body);
+  line-height: var(--lh-relaxed);
+  color: var(--color-ink);
+}
+
+/* ---------- Servicios ---------- */
+.servicios {
+  padding: var(--space-2xl) var(--space-lg) var(--space-3xl);
+}
+
+.servicios__inner {
+  max-width: var(--max-width-page);
+  margin: 0 auto;
+}
+
+.servicios__label {
+  max-width: var(--max-width-reading);
+  margin-bottom: var(--space-xl);
+}
+
+/* Individual service block */
+.servicio {
+  max-width: var(--max-width-reading);
+  margin-bottom: var(--space-3xl);
+  padding: var(--space-xl) var(--space-lg);
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  transition: border-color var(--duration-slow) var(--ease-editorial), background-color var(--duration-slow) var(--ease-editorial);
+}
+
+.servicio:hover {
+  border-color: rgba(29, 26, 23, 0.06);
+  background-color: rgba(166, 94, 30, 0.015);
+}
+
+.servicio:last-child {
+  margin-bottom: 0;
+}
+
+/* Alternate alignment for editorial rhythm */
+.servicio:nth-child(even) {
+  margin-left: auto;
+  margin-right: 0;
+}
+
+.servicio:nth-child(odd) {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+.servicio__number {
+  font-family: var(--font-serif);
+  font-size: var(--text-caption);
+  font-weight: 400;
+  font-style: italic;
+  color: var(--color-ink-soft);
+  letter-spacing: 0.04em;
+  margin-bottom: var(--space-sm);
+}
+
+.servicio__title {
+  font-size: var(--text-h2);
+  font-weight: 400;
+  margin-bottom: var(--space-md);
+  line-height: var(--lh-heading);
+}
+
+.servicio__desc {
+  font-size: var(--text-subtitle);
+  font-style: italic;
+  font-family: var(--font-serif);
+  color: var(--color-ink);
+  line-height: var(--lh-body);
+  margin-bottom: var(--space-xl);
+}
+
+.servicio__section-label {
+  font-family: var(--font-sans);
+  font-size: var(--text-caption);
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: var(--space-sm);
+  margin-top: var(--space-xl);
+}
+
+.servicio__list {
+  padding-left: 1.25em;
+  list-style: none;
+}
+
+.servicio__list li {
+  position: relative;
+  padding-left: 0;
+  margin-bottom: 0.5em;
+  font-size: var(--text-body);
+  line-height: var(--lh-body);
+  color: var(--color-ink);
+}
+
+.servicio__list li::before {
+  content: '—';
+  color: var(--color-accent);
+  position: absolute;
+  left: -1.25em;
+  font-weight: 400;
+}
+
+.servicio__text {
+  font-size: var(--text-body);
+  line-height: var(--lh-body);
+  color: var(--color-ink);
+  margin-bottom: var(--space-sm);
+}
+
+/* Thin mustard separator between services (subtle, not a hard divider) */
+.servicio + .servicio::before {
+  content: '';
+  display: block;
+  width: 3rem;
+  height: 1px;
+  background-color: var(--color-accent);
+  opacity: 0.3;
+  margin-bottom: var(--space-3xl);
+}
+
+.servicio:nth-child(even) + .servicio::before,
+.servicio:nth-child(even)::before {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ---------- Metodología ---------- */
+.metodologia {
+  padding: var(--space-3xl) var(--space-lg);
+}
+
+.metodologia__inner {
+  max-width: var(--max-width-reading);
+  margin: 0 auto;
+}
+
+.metodologia__title {
+  font-size: var(--text-h2);
+  font-weight: 400;
+  margin-bottom: var(--space-md);
+}
+
+.metodologia__intro {
+  font-size: var(--text-subtitle);
+  font-style: italic;
+  font-family: var(--font-serif);
+  color: var(--color-ink);
+  line-height: var(--lh-body);
+  margin-bottom: var(--space-xl);
+}
+
+.metodologia__steps {
+  counter-reset: step;
+  list-style: none;
+  padding: 0;
+}
+
+.metodologia__step {
+  counter-increment: step;
+  display: grid;
+  grid-template-columns: 3.5rem 1fr;
+  gap: 0;
+  align-items: baseline;
+  padding: var(--space-lg) 0;
+  border-bottom: 1px solid rgba(29, 26, 23, 0.06);
+}
+
+.metodologia__step:first-child {
+  padding-top: 0;
+}
+
+.metodologia__step:last-child {
+  border-bottom: none;
+}
+
+.metodologia__step-number {
+  font-family: var(--font-serif);
+  font-size: var(--text-h2);
+  font-weight: 300;
+  color: var(--color-accent);
+  line-height: 1;
+  opacity: 0.7;
+}
+
+.metodologia__step-content {
+  max-width: var(--max-width-reading);
+}
+
+.metodologia__step-name {
+  font-family: var(--font-serif);
+  font-size: var(--text-subtitle);
+  font-weight: 500;
+  color: var(--color-ink);
+  margin-bottom: 0.35em;
+}
+
+.metodologia__step-desc {
+  font-size: var(--text-body);
+  line-height: var(--lh-body);
+  color: var(--color-ink-soft);
+}
+
+/* ---------- Casos / Proyectos ---------- */
+.casos {
+  padding: var(--space-3xl) var(--space-lg);
+}
+
+.casos__inner {
+  max-width: var(--max-width-page);
+  margin: 0 auto;
+}
+
+.casos__label {
+  max-width: var(--max-width-reading);
+  margin-bottom: var(--space-xl);
+}
+
+/* Individual case */
+.caso {
+  max-width: var(--max-width-wide);
+  margin: 0 auto var(--space-3xl);
+}
+
+.caso:last-of-type {
+  margin-bottom: 0;
+}
+
+.caso__header {
+  margin-bottom: var(--space-xl);
+}
+
+.caso__tag {
+  font-family: var(--font-sans);
+  font-size: var(--text-caption);
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-ink-soft);
+  margin-bottom: var(--space-sm);
+}
+
+.caso__title {
+  font-size: var(--text-h2);
+  font-weight: 400;
+  margin-bottom: var(--space-sm);
+  line-height: var(--lh-heading);
+}
+
+.caso__bajada {
+  font-family: var(--font-serif);
+  font-size: var(--text-subtitle);
+  font-style: italic;
+  color: var(--color-ink-soft);
+  line-height: var(--lh-body);
+}
+
+.caso__body {
+  max-width: var(--max-width-reading);
+}
+
+.caso__section-label {
+  font-family: var(--font-sans);
+  font-size: var(--text-caption);
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-top: var(--space-xl);
+  margin-bottom: var(--space-sm);
+}
+
+.caso__section-label:first-child {
+  margin-top: 0;
+}
+
+.caso__text {
+  font-size: var(--text-body);
+  line-height: var(--lh-relaxed);
+  color: var(--color-ink);
+  margin-bottom: var(--space-sm);
+}
+
+.caso__text:last-child {
+  margin-bottom: 0;
+}
+
+.caso__list {
+  padding-left: 1.25em;
+  list-style: none;
+  margin-bottom: var(--space-sm);
+}
+
+.caso__list li {
+  position: relative;
+  padding-left: 0;
+  margin-bottom: 0.6em;
+  font-size: var(--text-body);
+  line-height: var(--lh-body);
+  color: var(--color-ink);
+}
+
+.caso__list li::before {
+  content: '—';
+  color: var(--color-accent);
+  position: absolute;
+  left: -1.25em;
+  font-weight: 400;
+}
+
+.caso__list li strong {
+  font-weight: 500;
+}
+
+.caso__blockquote {
+  font-family: var(--font-serif);
+  font-size: var(--text-subtitle);
+  font-style: italic;
+  color: var(--color-ink);
+  line-height: var(--lh-body);
+  padding-left: var(--space-xl);
+  border-left: 2px solid var(--color-accent);
+  margin: var(--space-lg) 0;
+  max-width: var(--max-width-reading);
+  opacity: 0.9;
+  position: relative;
+}
+
+.caso__blockquote::before {
+  content: '\201C';
+  position: absolute;
+  left: var(--space-xs);
+  top: -0.2em;
+  font-family: var(--font-serif);
+  font-size: 3rem;
+  font-weight: 300;
+  color: var(--color-accent);
+  opacity: 0.2;
+  line-height: 1;
+}
+
+.caso__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  font-size: var(--text-ui);
+  font-weight: 500;
+  color: var(--color-accent);
+  letter-spacing: 0.02em;
+  margin-top: var(--space-md);
+  margin-bottom: var(--space-sm);
+  transition: color var(--duration) var(--ease-out);
+}
+
+.caso__link:hover {
+  color: var(--color-accent-hover);
+}
+
+.caso__link-arrow {
+  transition: transform var(--duration) var(--ease-out);
+}
+
+.caso__link:hover .caso__link-arrow {
+  transform: translateX(3px);
+}
+
+/* Separator between cases */
+.caso + .caso::before {
+  content: '';
+  display: block;
+  width: 4rem;
+  height: 1px;
+  background-color: var(--color-accent);
+  opacity: 0.25;
+  margin: 0 auto var(--space-3xl);
+}
+
+/* ---------- CTA cierre ---------- */
+.hilando-cta {
+  padding: var(--space-2xl) var(--space-lg) var(--space-3xl);
+  text-align: center;
+}
+
+.hilando-cta__inner {
+  max-width: var(--max-width-reading);
+  margin: 0 auto;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .hilando-intro {
+    padding: var(--space-2xl) var(--space-md) var(--space-xl);
+  }
+
+  .servicios {
+    padding: var(--space-xl) var(--space-md) var(--space-2xl);
+  }
+
+  .servicio {
+    margin-bottom: var(--space-2xl);
+  }
+
+  .servicio:nth-child(even) {
+    margin-left: 0;
+  }
+
+  .servicio + .servicio::before {
+    margin-bottom: var(--space-2xl);
+  }
+
+  .metodologia {
+    padding: var(--space-2xl) var(--space-md);
+  }
+
+  .metodologia__step {
+    grid-template-columns: 2.5rem 1fr;
+  }
+
+  .casos {
+    padding: var(--space-2xl) var(--space-md);
+  }
+
+  .caso {
+    margin-bottom: var(--space-2xl);
+  }
+
+  .caso + .caso::before {
+    margin-bottom: var(--space-2xl);
+  }
+
+  .hilando-cta {
+    padding: var(--space-xl) var(--space-md) var(--space-2xl);
+  }
+}

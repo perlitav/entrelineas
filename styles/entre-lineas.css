@@ -1,0 +1,493 @@
+/* =============================================
+   ENTRE LÍNEAS — Page styles
+   Editorial collage aesthetic: layered, textured,
+   analog journal feel. Ink, paper, handwritten.
+   ============================================= */
+
+/* ---------- Page intro / hero ---------- */
+.el-intro {
+  padding: var(--space-3xl) var(--space-lg) var(--space-2xl);
+  text-align: center;
+  position: relative;
+}
+
+/* Ink decoration — radial gradient blot */
+.el-intro::after {
+  content: '';
+  position: absolute;
+  top: 12%;
+  right: 8%;
+  width: clamp(120px, 18vw, 240px);
+  height: clamp(120px, 18vw, 240px);
+  background: radial-gradient(
+    ellipse at center,
+    rgba(166, 94, 30, 0.12) 0%,
+    rgba(166, 94, 30, 0.04) 40%,
+    transparent 70%
+  );
+  border-radius: 45% 55% 50% 50% / 50% 45% 55% 50%;
+  pointer-events: none;
+}
+
+.el-intro__inner {
+  max-width: var(--max-width-narrow);
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.el-intro__title {
+  font-family: var(--font-serif);
+  font-size: var(--text-h1);
+  font-weight: 400;
+  font-style: italic;
+  line-height: var(--lh-tight);
+  color: var(--color-ink);
+  margin-bottom: var(--space-lg);
+}
+
+.el-intro__body {
+  font-size: var(--text-body);
+  line-height: var(--lh-relaxed);
+  color: var(--color-ink-soft);
+  max-width: var(--max-width-narrow);
+  margin: 0 auto var(--space-lg);
+}
+
+/* Handwritten note after intro */
+.el-intro .hand-text {
+  margin-top: var(--space-sm);
+  font-size: var(--text-hand);
+  opacity: 0.85;
+}
+
+/* ---------- Section shared ---------- */
+.el-section {
+  padding: var(--space-2xl) var(--space-lg) var(--space-3xl);
+  position: relative;
+}
+
+.el-section__inner {
+  max-width: var(--max-width-reading);
+  margin: 0 auto;
+}
+
+.el-section__title {
+  font-family: var(--font-serif);
+  font-size: var(--text-h2);
+  font-weight: 500;
+  line-height: var(--lh-heading);
+  color: var(--color-ink);
+  margin-bottom: var(--space-xl);
+}
+
+/* ---------- Podcast section ---------- */
+.el-podcast {
+  padding-bottom: var(--space-2xl);
+}
+
+/* Featured episode — collage card */
+.el-podcast-card {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: var(--space-xl);
+  align-items: start;
+  padding: var(--space-lg);
+  border-radius: var(--radius-md);
+}
+
+.el-podcast-card__cover {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background-color: var(--color-paper);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Vintage inset shadow — paper feel */
+.el-podcast-card__cover::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-md);
+  box-shadow:
+    inset 0 0 30px rgba(29, 26, 23, 0.10),
+    inset 0 2px 8px rgba(29, 26, 23, 0.06);
+  pointer-events: none;
+}
+
+.el-podcast-card__cover-placeholder {
+  font-family: var(--font-serif);
+  font-size: var(--text-ui);
+  font-style: italic;
+  color: var(--color-ink-soft);
+  opacity: 0.6;
+  text-align: center;
+  padding: var(--space-sm);
+  line-height: var(--lh-body);
+}
+
+.el-podcast-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.el-podcast-card__ep {
+  font-family: var(--font-sans);
+  font-size: var(--text-caption);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.el-podcast-card__title {
+  font-family: var(--font-serif);
+  font-size: var(--text-subtitle);
+  font-weight: 500;
+  line-height: var(--lh-heading);
+  color: var(--color-ink);
+}
+
+.el-podcast-card__hook {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: var(--text-body);
+  color: var(--color-ink-soft);
+  line-height: var(--lh-body);
+}
+
+.el-podcast-card__excerpt {
+  font-size: var(--text-body);
+  line-height: var(--lh-relaxed);
+  color: var(--color-ink);
+  max-width: var(--max-width-reading);
+}
+
+.el-podcast-card__cta {
+  margin-top: var(--space-sm);
+}
+
+/* Podcast list — additional episodes */
+.el-podcast-list {
+  margin-top: var(--space-xl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.el-podcast-item {
+  padding: var(--space-lg) 0 var(--space-lg) var(--space-md);
+  border-top: none;
+  border-left: 3px solid var(--color-accent);
+  transition: border-color var(--duration) var(--ease-out),
+              background-color var(--duration) var(--ease-out);
+}
+
+.el-podcast-item:hover {
+  border-left-color: var(--color-accent-hover);
+  background-color: var(--color-amber-wash);
+}
+
+.el-podcast-item__ep {
+  font-family: var(--font-sans);
+  font-size: var(--text-caption);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: var(--space-xs);
+}
+
+.el-podcast-item__title {
+  font-family: var(--font-serif);
+  font-size: var(--text-subtitle);
+  font-weight: 500;
+  line-height: var(--lh-heading);
+  color: var(--color-ink);
+  margin-bottom: var(--space-xs);
+}
+
+.el-podcast-item__context {
+  font-size: var(--text-body);
+  line-height: var(--lh-body);
+  color: var(--color-ink-soft);
+  margin-bottom: var(--space-sm);
+  max-width: var(--max-width-reading);
+}
+
+.el-podcast-item__link {
+  font-family: var(--font-sans);
+  font-size: var(--text-ui);
+  font-weight: 500;
+  color: var(--color-accent);
+  letter-spacing: 0.02em;
+  transition: color var(--duration) var(--ease-out);
+}
+
+.el-podcast-item__link:hover {
+  color: var(--color-accent-hover);
+}
+
+/* ---------- Series section ---------- */
+.el-series-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-xl);
+}
+
+/* Series card base */
+.el-series-card {
+  padding: var(--space-xl) var(--space-lg);
+  border-radius: var(--radius-md);
+  transition: transform var(--duration-slow) var(--ease-editorial),
+              box-shadow var(--duration-slow) var(--ease-editorial);
+  position: relative;
+  box-shadow: var(--shadow-card);
+}
+
+.el-series-card:hover {
+  box-shadow: var(--shadow-card-hover);
+}
+
+/* Amber wash variant */
+.el-series-card--amber {
+  background-color: rgba(166, 94, 30, 0.08);
+  border: 1px solid rgba(166, 94, 30, 0.15);
+}
+
+.el-series-card--amber:hover {
+  transform: rotate(-0.5deg) translateY(-3px);
+}
+
+/* Dark ink wash variant */
+.el-series-card--dark {
+  background-color: var(--color-dark-bg);
+  color: var(--color-dark-ink);
+  border: none;
+}
+
+.el-series-card--dark:hover {
+  transform: rotate(0.3deg) translateY(-3px);
+}
+
+.el-series-card--dark .el-series-card__name {
+  color: var(--color-dark-ink);
+}
+
+.el-series-card--dark .el-series-card__territory {
+  color: var(--color-dark-soft);
+}
+
+.el-series-card--dark .el-series-card__status {
+  color: var(--color-dark-soft);
+}
+
+.el-series-card--dark .el-pending {
+  background-color: rgba(246, 241, 232, 0.1);
+  color: var(--color-dark-soft);
+}
+
+.el-series-card__name {
+  font-family: var(--font-serif);
+  font-size: var(--text-subtitle);
+  font-weight: 500;
+  font-style: italic;
+  line-height: var(--lh-heading);
+  color: var(--color-ink);
+  margin-bottom: var(--space-sm);
+}
+
+.el-series-card__territory {
+  font-size: var(--text-body);
+  line-height: var(--lh-body);
+  color: var(--color-ink-soft);
+  max-width: var(--max-width-narrow);
+}
+
+.el-series-card__status {
+  display: inline-block;
+  margin-top: var(--space-md);
+  font-family: var(--font-sans);
+  font-size: var(--text-caption);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: var(--color-ink-soft);
+  opacity: 0.7;
+}
+
+/* ---------- Notas / Textos section ---------- */
+.el-notas-section {
+  position: relative;
+}
+
+/* Ink decoration on notas section */
+.el-notas-section::before {
+  content: '';
+  position: absolute;
+  top: 5%;
+  left: 3%;
+  width: clamp(80px, 12vw, 160px);
+  height: clamp(80px, 12vw, 160px);
+  background: radial-gradient(
+    ellipse at center,
+    rgba(29, 26, 23, 0.06) 0%,
+    rgba(29, 26, 23, 0.02) 40%,
+    transparent 70%
+  );
+  border-radius: 55% 45% 50% 50% / 45% 55% 45% 55%;
+  pointer-events: none;
+}
+
+.el-notas-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.el-nota {
+  padding: var(--space-xl) 0 var(--space-xl) var(--space-md);
+  border-bottom: 1px solid var(--color-paper);
+  border-left: 2px solid transparent;
+  transition: padding-left var(--duration) var(--ease-out),
+              border-left-color var(--duration) var(--ease-out);
+}
+
+.el-nota:hover {
+  padding-left: var(--space-lg);
+  border-left-color: var(--color-accent);
+}
+
+.el-nota:first-child {
+  padding-top: 0;
+}
+
+.el-nota:last-child {
+  border-bottom: none;
+}
+
+.el-nota__title {
+  font-family: var(--font-serif);
+  font-size: var(--text-subtitle);
+  font-weight: 500;
+  line-height: var(--lh-heading);
+  color: var(--color-ink);
+  margin-bottom: var(--space-sm);
+}
+
+.el-nota__excerpt {
+  font-size: var(--text-body);
+  line-height: var(--lh-relaxed);
+  color: var(--color-ink);
+  max-width: var(--max-width-reading);
+  margin-bottom: var(--space-md);
+}
+
+.el-nota__link {
+  font-family: var(--font-sans);
+  font-size: var(--text-ui);
+  font-weight: 500;
+  color: var(--color-accent);
+  letter-spacing: 0.02em;
+  transition: color var(--duration) var(--ease-out);
+}
+
+.el-nota__link:hover {
+  color: var(--color-accent-hover);
+}
+
+/* ---------- Pending-content marker — vintage label ---------- */
+.el-pending {
+  font-family: var(--font-sans);
+  font-size: var(--text-caption);
+  font-weight: 500;
+  color: var(--color-ink-soft);
+  background-color: var(--color-paper);
+  padding: 0.2em 0.8em;
+  border-radius: 999px;
+  border: 1px dashed rgba(110, 102, 94, 0.3);
+  opacity: 0.75;
+  display: inline-block;
+  margin-bottom: 0.3em;
+  letter-spacing: 0.03em;
+}
+
+/* ---------- Cierre / CTA ---------- */
+.el-cierre {
+  padding: var(--space-2xl) var(--space-lg) var(--space-3xl);
+  text-align: center;
+}
+
+.el-cierre__inner {
+  max-width: var(--max-width-narrow);
+  margin: 0 auto;
+}
+
+.el-cierre__text {
+  font-family: var(--font-serif);
+  font-size: var(--text-subtitle);
+  font-style: italic;
+  line-height: var(--lh-heading);
+  color: var(--color-ink);
+  margin-bottom: var(--space-lg);
+  max-width: var(--max-width-narrow);
+}
+
+/* Handwritten note in cierre */
+.el-cierre__hand {
+  margin-top: var(--space-lg);
+  transform: rotate(-1.5deg);
+  display: inline-block;
+  opacity: 0.8;
+  font-size: clamp(1.1rem, 1.3vw + 0.3rem, 1.5rem);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .el-intro {
+    padding: var(--space-2xl) var(--space-md) var(--space-xl);
+  }
+
+  .el-section {
+    padding: var(--space-xl) var(--space-md) var(--space-2xl);
+  }
+
+  .el-podcast-card {
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+    transform: none;
+  }
+
+  .el-podcast-card__cover {
+    max-width: 180px;
+    margin: 0 auto;
+  }
+
+  .el-series-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+  }
+
+  .el-series-card {
+    transform: none !important;
+  }
+
+  .el-cierre {
+    padding: var(--space-xl) var(--space-md) var(--space-2xl);
+  }
+
+  .el-intro::after {
+    width: 100px;
+    height: 100px;
+    opacity: 0.8;
+  }
+
+  .el-notas-section::before {
+    display: none;
+  }
+}
